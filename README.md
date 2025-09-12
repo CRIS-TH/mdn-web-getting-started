@@ -8,8 +8,8 @@ Follow each step in the tutorial to create your website files as a **feature**.
 There is a screenshot image at the bottom of each step in the tutorials.
 Your webpage should look exactly like that after each step.
 
-In the articles, they use a `test-site` directory for the files. Do not use this directory name.
-Instead use the **cloned repository directory** in your `~/work/repos` directory.
+In the articles, they use a `web-projects/first-website` directory for the files. Do not use this directory name.
+Instead use the **repository directory you will clone** in your `~/work/repos` directory.
 
 For each step add a feature:
 
@@ -25,11 +25,21 @@ Next, open your terminal, and go to your `~/work/repos` directory. Replace `<rep
 
 Lines starting with `#` are comments. They are messages for the user and ignored by the shell.
 
+Run these commands:
+
 ```bash
+# create directory to contain git repositories
 mkdir ~/work/repos
+
+# change to that directory
 cd ~/work/repos
+
+# clone the remote (github.com) repository into your local directory
 git clone <repository URL>
+
+# change into that repository directory
 cd <cloned directory>
+
 # open the current directory in VS code
 code .
 ```
@@ -54,6 +64,7 @@ git commit -m 'created webpage with title and logo image'
 
 # go back to your main branch and merge the feature branch
 git checkout main
+# if the `main` branch does not exist, try `git checkout master`
 git merge html
 
 # push the changes to Github
@@ -86,7 +97,7 @@ git add index.html styles/
 git commit -m 'added webpage style'
 
 # go back to your main branch and merge the feature branch
-git checkout main
+git checkout main  # or `master`
 git merge css
 
 # push the changes to Github
@@ -98,9 +109,8 @@ git push
 ```bash
 # pull any changes that were pushed to your repository
 git pull
-```
 
-```bash
+# create new branch
 git checkout -b javascript
 ```
 
@@ -113,7 +123,7 @@ git add index.html scripts/
 git commit -m 'added webpage interactivity'
 
 # go back to your main branch and merge the feature branch
-git checkout main
+git checkout main  # or `master`
 git merge javascript
 
 # push the changes to Github
